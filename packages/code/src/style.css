@@ -1,0 +1,72 @@
+:host {
+  display: block;
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  border: 1px solid color-mix(in oklab, currentColor 20%, transparent);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0d1117;
+}
+
+.lines {
+  margin: 0;
+  padding: 12px 8px;
+  text-align: right;
+  color: color-mix(in oklab, white 55%, transparent);
+  background: color-mix(in oklab, black 15%, transparent);
+  user-select: none;
+}
+
+.editor-shell {
+  position: relative;
+  min-height: 260px;
+}
+
+.highlight,
+.editor,
+.diagnostics {
+  box-sizing: border-box;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  min-height: 260px;
+  margin: 0;
+  padding: 12px;
+  font: inherit;
+  line-height: 1.5;
+  tab-size: 2;
+  overflow: auto;
+}
+
+.highlight,
+.diagnostics {
+  pointer-events: none;
+}
+
+.highlight pre {
+  background: transparent !important;
+  margin: 0;
+  padding: 0;
+}
+
+.diagnostic-marker {
+  position: absolute;
+  left: 0;
+  right: 0;
+  box-shadow: inset 0 -2px 0 0 #ff6b6b;
+}
+
+.editor {
+  color: transparent;
+  caret-color: white;
+  background: transparent;
+  border: 0;
+  outline: none;
+  resize: vertical;
+}
