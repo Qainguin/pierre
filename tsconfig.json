@@ -18,6 +18,9 @@
       "path": "packages/trees/tsconfig.json"
     },
     {
+      "path": "packages/code/tsconfig.json"
+    },
+    {
       "path": "packages/truncate/tsconfig.json"
     },
     {
